@@ -51,7 +51,8 @@
           <li>
             <figure>
               <div class="card">
-                <svg class="pencil" viewBox="0 0 200 200" role="img" aria-label="A goal card: a corner space with two straight sides and an inward curve, four times" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="pencil" viewBox="0 0 200 200" role="img" aria-label="Four goal cards, one for each corner space: two straight sides and an inward curve" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                    <defs><g id="g1-corner">
                     <clipPath id="g1-c"><path d="M36 36 L164 36 A128 128 0 0 0 36 164 Z"/></clipPath>
                     <path d="M36 36 L164 36 A128 128 0 0 0 36 164 Z" fill="currentColor" fill-opacity="0.07" stroke="none"/>
                     <g clip-path="url(#g1-c)" stroke-width="0.8">
@@ -118,8 +119,16 @@
                     <path d="M33.9 36 L60.1 35.8 L86.4 35.7 L112.7 36.2 L139 36.5 L165.3 36" stroke-width="1.6" opacity="0.92"/>
                     <path d="M36 166.9 L35.9 140.1 L35.7 113.4 L35.7 86.6 L35.7 59.8 L36 33.1" stroke-width="1.6" opacity="0.92"/>
                     <path d="M164 36.2 L158.4 36 L152.8 36.2 L147.3 36.9 L141.8 38 L136.3 38.9 L130.8 40.2 L125.6 42.2 L120.2 43.6 L114.9 45.5 L109.8 47.8 L104.8 50.3 L100 53.2 L95.3 56.2 L90.5 59 L86.1 62.5 L81.6 65.8 L77.3 69.4 L73.5 73.5 L69.7 77.6 L65.7 81.5 L62.3 86 L59.3 90.7 L56.3 95.4 L53.4 100.1 L50.2 104.8 L47.8 109.8 L46 115.1 L43.5 120.1 L41.6 125.4 L40.3 130.8 L39.1 136.3 L37.9 141.8 L37.4 147.3 L36.8 152.9 L35.8 158.4 L35.9 164" stroke-width="1.6" opacity="0.92"/>
+                    </g></defs>
+                    <rect x="4" y="4" width="92" height="92" rx="9" stroke-width="1" opacity="0.3"/>
+                    <use href="#g1-corner" transform="translate(4 4) scale(0.46)"/>
+                    <rect x="104" y="4" width="92" height="92" rx="9" stroke-width="1" opacity="0.3"/>
+                    <use href="#g1-corner" transform="translate(104 4) scale(0.46) rotate(90 100 100)"/>
+                    <rect x="104" y="104" width="92" height="92" rx="9" stroke-width="1" opacity="0.3"/>
+                    <use href="#g1-corner" transform="translate(104 104) scale(0.46) rotate(180 100 100)"/>
+                    <rect x="4" y="104" width="92" height="92" rx="9" stroke-width="1" opacity="0.3"/>
+                    <use href="#g1-corner" transform="translate(4 104) scale(0.46) rotate(270 100 100)"/>
                   </svg>
-                <p class="count" aria-hidden="true">×4</p>
               </div>
               <figcaption class="caption"><strong>The cards show the spaces to end with:</strong> here, four corners.</figcaption>
             </figure>
