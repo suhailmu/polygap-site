@@ -83,6 +83,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .site-nav a:hover { background: var(--accent-weak); color: var(--accent-ink); }
 .site-nav a[aria-current="page"] { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 6px; }
+@media (max-width: 400px) { .site-nav a { padding: 0 7px; } .brand { gap: 8px; font-size: 21px; } } /* the name and three links fit at 375 px */
 
 /* headings: the app's serif italic */
 h1, h2, h3 { font-family: var(--serif); font-style: italic; font-weight: 600; letter-spacing: 0.005em; line-height: 1.15; text-wrap: balance; }
